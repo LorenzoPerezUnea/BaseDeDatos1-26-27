@@ -30,17 +30,15 @@
     - [x] [Clase 16. SQL DML: INSERT, UPDATE y DELETE](Parcial-2/4-SQL/3-sql-dml-crud)
     - [x] [Clase 17. SQL DML: SELECT, WHERE y ORDER BY](Parcial-2/4-SQL/4-sql-select)
     - [x] [Clase 18. SQL DML: Funciones, GROUP BY y HAVING](Parcial-2/4-SQL/5-sql-agregacion)
-    - [ ] [Clase 19. SQL Avanzado: JOIN](Parcial-2/4-SQL/6-sql-joins)
-    - [ ] [Clase 20. SQL Avanzado: Subconsultas](Parcial-2/4-SQL/7-sql-subconsultas)
-    - [ ] [Clase 21. SQL Avanzado: Vistas](Parcial-2/4-SQL/8-sql-vistas)
-    - [ ] [Clase 22. SQL Avanzado: Procedimientos Almacenados](Parcial-2/4-SQL/9-sql-stored-procedures)
-    - [ ] [Clase 23. SQL Avanzado: Transacciones](Parcial-2/4-SQL/10-sql-transacciones)
-    - [ ] [Clase 24. Optimización I: Índices y EXPLAIN](Parcial-2/4-SQL/11-optimizacion-1)
-    - [ ] [Clase 25. Optimización II: Buenas prácticas y rendimiento](Parcial-2/4-SQL/12-optimizacion-2)
+    - [x] [Clase 19. SQL Avanzado: JOIN](Parcial-2/4-SQL/6-sql-joins)
+    - [x] [Clase 20. SQL Avanzado: Subconsultas](Parcial-2/4-SQL/7-sql-subconsultas)
+    - [x] [Clase 21. SQL Avanzado: Vistas](Parcial-2/4-SQL/8-sql-vistas)
+    - [x] [Clase 22. SQL Avanzado: Procedimientos Almacenados](Parcial-2/4-SQL/9-sql-stored-procedures)
+    - [x] [Clase 23. SQL Avanzado: Transacciones](Parcial-2/4-SQL/10-sql-transacciones)
+    - [x] [Clase 24. Optimización I: Índices y EXPLAIN](Parcial-2/4-SQL/11-optimizacion-1)
+    - [x] [Clase 25. Optimización II: Buenas prácticas y rendimiento](Parcial-2/4-SQL/12-optimizacion-2)
     - [ ] [Clase 26. MySQL Cloud: AWS RDS y Google Cloud SQL](Parcial-2/4-SQL/13-mysql-cloud)
     - [ ] [Taller 2. Desarrollo de un caso práctico completo con SQL](Parcial-2/4-SQL/14-taller-sql)
-    
-  
 - [ ] Examen Final
 - [ ] Revisión del Examen Final
 

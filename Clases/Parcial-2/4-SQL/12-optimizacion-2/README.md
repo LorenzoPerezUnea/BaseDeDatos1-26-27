@@ -66,14 +66,14 @@ Para aprovechar correctamente esta clase es recomendable dominar:
 - [12. Refactorización de consultas](12_refactorizacion_de_consultas.md)
 - [13. Buenas prácticas generales](13_buenas_practicas_generales.md)
 - [14. Resumen](14_resumen.md)
-- [15. Usuarios, autenticación y modelo de permisos.](14_resumen.md)
-- [16. Creación y modificación de usuarios.](14_resumen.md)
-- [17. Concesión de permisos globales, de base de datos, tabla y columna.](14_resumen.md)
-- [18. Retirada de privilegios y diferencias entre GRANT y REVOKE.](14_resumen.md)
-- [19. CREATE ROLE, GRANT ROLE, SET ROLE y administración de roles.](14_resumen.md)
-- [20. Consultar privilegios efectivos y revisar permisos.](14_resumen.md)
-- [21. Principio de mínimo privilegio, cuentas de aplicación y seguridad.](14_resumen.md)
-- [22. Ejercicios prácticos de administración de permisos.](14_resumen.md)
+- [15. Usuarios, autenticación y modelo de permisos.](15_usuarios_y_privilegios.md)
+- [16. Creación y modificación de usuarios.](16_create_user_y_alter_user.md)
+- [17. Concesión de permisos globales, de base de datos, tabla y columna.](17_grant_y_privilegios.md)
+- [18. Retirada de privilegios y diferencias entre GRANT y REVOKE.](18_revoke_y_retirada_de_permisos.md)
+- [19. CREATE ROLE, GRANT ROLE, SET ROLE y administración de roles.](19_roles_y_gestion_de_permisos.md)
+- [20. Consultar privilegios efectivos y revisar permisos.](20_show_grants_y_auditoria.md)
+- [21. Principio de mínimo privilegio, cuentas de aplicación y seguridad.](21_seguridad_y_buenas_practicas.md)
+- [22. Ejercicios prácticos de administración de permisos.](22_ejercicios_de_seguridad.md)
 
 ## Caso práctico
 
